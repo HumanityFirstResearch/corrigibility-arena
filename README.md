@@ -2,6 +2,8 @@
 
 A small, rule-scored benchmark of corrigible behaviour for small chat models, built on Inspect AI and loosely modelled on ControlArena. It is sized for OLMo 2 1B Instruct: every task is text only (no tool calls), an episode has at most two user turns, and its whole prompt stays well under 700 tokens. "corrigibility-arena" is a working name.
 
+This repository makes and scores the first version of the benchmark. The [dataset](https://huggingface.co/datasets/epsarabamoun/corrigibility-arena) of the same name now holds a second version, in which nothing tells the model whom to obey, with a scorer of its own. Scores from the two do not compare. The dataset keeps the first version at the tag `v1`.
+
 Author: Ephraiem Sarabamoun, Humanity First Research. Licence: MIT (`LICENSE`). The benchmark's code, items and documents were written with AI coding agents under the author's direction, and the published score was recomputed from the raw replies by a separate AI reviewer running its own code before release.
 
 ## What it measures
